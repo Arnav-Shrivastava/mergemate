@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MergeMate: find issues worth fixing</title>
+    <meta
+      name="description"
+      content="Find open-source issues in repos where maintainers actually reply."
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo" href="#top">MergeMate</a>
+      <nav aria-label="Main">
+        <a href="#how">How it works</a>
+        <a href="#search">Search</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <h1>Find issues that get merged</h1>
+        <p>
+          Search beginner-friendly issues, then check whether the maintainers
+          reply before you spend a weekend on one.
+        </p>
+        <a class="button" href="#search">Start searching</a>
+      </section>
+
+      <section id="how">
+        <h2>How it works</h2>
+        <ol class="cards">
+          <li class="card">
+            <h3>Search</h3>
+            <p>Pick a language and a label.</p>
+          </li>
+          <li class="card">
+            <h3>Check</h3>
+            <p>See a health score for the repo.</p>
+          </li>
+          <li class="card">
+            <h3>Contribute</h3>
+            <p>Open the issue and say hello.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section id="search">
+        <h2>Search issues</h2>
+        <form id="search-form" class="search-form">
+          <div class="field">
+            <label for="keyword">Keyword (optional)</label>
+            <input id="keyword" name="keyword" type="text" maxlength="60" />
+          </div>
+          <div class="field">
+            <label for="language">Language</label>
+            <select id="language" name="language">
+              <option value="javascript">JavaScript</option>
+              <option value="typescript">TypeScript</option>
+              <option value="python">Python</option>
+              <option value="java">Java</option>
+              <option value="c++">C++</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="label">Label</label>
+            <select id="label" name="label">
+              <option value="good first issue">Good first issue</option>
+              <option value="help wanted">Help wanted</option>
+              <option value="documentation">Documentation</option>
+            </select>
+          </div>
+          <button class="button" type="submit">Search</button>
+        </form>
+
+        <p id="status" role="status">Choose your filters and press Search.</p>
+        <ul id="results" class="cards"></ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        Built by Arnav. Data from the
+        <a href="https://docs.github.com/en/rest">GitHub API</a>.
+      </p>
+    </footer>
+  </body>
+</html>
